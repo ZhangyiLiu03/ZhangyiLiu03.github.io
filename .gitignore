@@ -8,3 +8,5 @@ cv/*.bcf
 cv/*.blg
 cv/*.log
 cv/*.run.xml
+# Chinese CV: local only, the site publishes the English version
+cv/cv_zh.*
